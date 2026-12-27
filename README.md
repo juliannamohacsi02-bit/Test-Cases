@@ -1,2 +1,146 @@
 # Test-Cases
 Hungarian
+
+
+
+**1. Teszteset:**
+
+TC ID: TC-RENDELÉS-002
+Teszt megnevezése:
+Sikeres rendelés leadása vendég vásárlóként utánvételel
+Teszt típusa: Manuális/ pozitív
+Prioritás: High
+Előfeltételek: A felhasználó nincs bejelentkezve, a kosár üres
+Tesztadat: Browser: Google Chrome
+Végrehajtási lépések:
+	1. Egy kiválasztott terméket rakjon be a kosárba.
+	2. Lépjen a kosár oldalra, majd kattintson a „Tovább a pénztárhoz” gombra.
+	3. Válassza ki, hogy vendég ként szeretne rendelni.
+4. Adjon meg érvényes nevet, e-mail-címet, szállítási címet.
+5. Válassza ki az utánvétel fizetési módot, majd kattintson a „Megrendelés
+elküldése” gombra.
+Elvárt eredmény: A lépések végre hajtása által, sikeres és pontos megrendelés történik.
+
+
+**2. Teszteset:**
+
+TC ID: TC-KOSAR-004
+Teszt megnevezése:
+Termék törlése a kosárból
+Teszt típusa: Manuális/ pozitív
+Prioritás: High
+Előfeltételek: A kosárban legalább egy termék van
+Tesztadat: Browser: Google Chrome Termék: Piros kabát
+Végrehajtási lépések:
+	1. Nyissa meg a kosár oldalt.
+	2. Kattintson a második termék mellett található „Törlés” ikonra.
+Elvárt eredmény: A kosárban a kitörölt termék többé nem jelenik meg.
+
+
+**3. Teszteset:**
+
+TC ID: TC-REND-021
+Teszt megnevezése:
+Rendelés megkísérlése üres kosárral
+Teszt típusa: Manuális/ negatív
+Prioritás: Medium
+Előfeltételek: A kosárban nincs termék
+Tesztadat: Browser: Google Chrome
+Végrehajtási lépések:
+	1. Nyissuk meg a kosár oldalt amiben nincsen termék.
+	2. Próbálja meg elindítani a rendelési folyamatot a „Pénztár” gombra kattintva.
+Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot
+
+
+**4. Teszteset:**
+
+TC-01
+Név: Sikeres időpontfoglalás regisztrált felhasználóként
+Előfeltétel: Regisztrált felhasználó
+Tesztadat: Manuális / pozitív
+Tesztlépések: 
+	1.A felhasználó bejelentkezés után kiválaszt egy szolgáltatást és egy időpontot.
+	2.A felhasználó elindítja a foglalási folyamatot
+	3.A felhasználó kitölti a személyes adatokat majd rányom a foglalás gombra.
+	4.Megfigyeli a weboldal visszajelzését és ellenőrzi a visszaigazoló emailt.
+Elvárt eredmény: A felhasználó foglalása visszaigazolásra kerül emailban és a rendszerbe visszaigazoltnak mutatja.
+
+
+**5. Teszteset:**
+
+TC-02
+Név: Foglalási kísérlet már lefoglalt időpontra
+Előfeltétel: Legalább egy már foglalt időpont.
+Tesztadat: Manuális / negatív
+Tesztlépések: 
+1.	Válaszd ki egy szolgáltatást a szolgáltatások listájából.
+2.	Próbálj meg rákattintani vagy kiválasztani egy már lefoglalt időpontot.
+Elvárt eredmény: A rendszer nem engedi, hogy már lefoglalt időpontra újabb foglalást indítsunk. Hibaüzenetet ír ki.
+
+
+**6. Teszteset:**
+
+TC-03
+Név: Kötelező mezők üresen hagyása
+Előfeltétel: A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.
+Tesztadat: Manuális / negatív
+Tesztlépések: 
+1. Hagyja üresen a Név, E-mail-cím, Telefonszám mezőket és kattintson a foglalás véglegesítése gombra.
+2. Ismételje meg a lépéseket úgy, hogy csak egy mezőt hagy üresen és úgy, hogy két mezőt hagy üresen. A többi mezőre érvényes adatot írjon.
+Elvárt eredmény: A rendszer nem engedi a foglalás véglegesítését és piros hibaüzenettel jelzi a problémát.
+
+
+**7. Teszteset:**
+
+TC-04
+Név: Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)
+Előfeltétel: Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes.
+Tesztadat: Manuális / negatív
+Tesztlépések: 
+1.Nyissa meg a felhasználói fiókodban a Foglalásaim menüpontot.
+	2. Válassza ki azt az aktív foglalást, amely 24 órán belül esedékes.
+	3. Kattintson a Foglalás lemondása gombra.
+	4. Ellenőrizze a foglalás státuszát.
+Elvárt eredmény: A rendszer nem engedi a foglalás lemondását.
+
+
+**8. Teszteset:**
+
+TC-05
+Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)
+Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont.
+Tesztadat: Manuális / negatív
+Tesztlépések:
+1. Nyissa meg a felhasználói fiókodban a Foglalásaim menüpontot.
+2. Válassza ki azt az aktív foglalást és kattintson a Foglalás módosítása gombra.
+3. Az időpontválasztó listában próbáljon meg kiválasztani olyan időpontot, amely már foglalt és véglegesíteni a módosítást.
+Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítását.
+
+
+**9. Teszteset:**
+
+ID: MENT-002
+Név: Video mentési funkció
+Tesztadat:	 Email: example@example.com
+Jelszó: Jelszo123
+Előfeltétel: Be van jelentkezve egy felhasználóval
+Lépések: 	Jelentkezzen be
+		Nyisson meg egy videót
+		Kattintson a mentés gombra és válasszon ki egy lejátszási listát, ahova el
+szeretné menteni és mentse el.
+Várt eredmény: Az elmentett videó a kiválasztott lejátszási listába kerül.
+
+Tényleges eredmény: Az elmentett videó a kiválasztott lejátszási listába kerül.
+Státusz: Pass
+
+
+**10. Teszteset:**
+
+TC ID: PSW003
+Teszteset neve: Hibaüzenet megjelenése
+Előfeltétel: nincs
+Tesztadat:
+Browser: Google Chrome (v154.0)
+OS: Windows 11
+Lépések: Lépjen a bejelentkezés felületre és adjon meg hibás bejelentkezési adatot. 
+Várt eredmény: Megjelenik egy hibaüzenet
