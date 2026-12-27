@@ -44,12 +44,13 @@ TC ID: TC-REND-021
 Teszt megnevezése: Rendelés megkísérlése üres kosárral  
 Teszt típusa: Manuális/ negatív  
 Prioritás: Medium  
+Környezet: Google Chrome, Windows 11  
 Előfeltételek: A kosárban nincs termék  
-Tesztadat: Browser: Google Chrome  
+Tesztadat: -
 Végrehajtási lépések:  
-	1. Nyissuk meg a kosár oldalt amiben nincsen termék.  
+	1. Nyissa meg a kosár oldalt, amiben nincsen termék.  
 	2. Próbálja meg elindítani a rendelési folyamatot a „Pénztár” gombra kattintva.  
-Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot
+Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot, a Pénztár gomb nem kattintható.
 
 
 **4. Teszteset:**
