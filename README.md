@@ -57,14 +57,16 @@ Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot, a Pénztár go
 
 TC-01  
 Név: Sikeres időpontfoglalás regisztrált felhasználóként  
-Előfeltétel: Regisztrált felhasználó  
-Tesztadat: Manuális / pozitív  
+Teszt típusa: Manuális / pozitív  
+Prioritás: High  
+Előfeltétel: Regisztrált felhasználó, létezik legalább egy szolgáltatás szabad időponttal  
+Tesztadat: Szolgáltatás: Hajvágás, Időpont: 2027.01.10. 10:00
 Tesztlépések:   
-	1.A felhasználó bejelentkezés után kiválaszt egy szolgáltatást és egy időpontot.  
-	2.A felhasználó elindítja a foglalási folyamatot  
-	3.A felhasználó kitölti a személyes adatokat majd rányom a foglalás gombra.  
-	4.Megfigyeli a weboldal visszajelzését és ellenőrzi a visszaigazoló emailt.  
-Elvárt eredmény: A felhasználó foglalása visszaigazolásra kerül emailban és a rendszerbe visszaigazoltnak mutatja.
+	1.Bejelentkezés után válasszon ki egy szolgáltatást és egy időpontot.  
+	2.Indítsa a foglalási folyamatot  
+	3.Töltse ki a személyes adatokat majd rányom a foglalás gombra.  
+	4.Ellenőrzze a weboldal visszajelzését és a visszaigazoló e-mailt.  
+Elvárt eredmény: A felhasználó foglalása visszaigazolásra kerül e-mailben és a rendszerben visszaigazolt státusza van.
 
 
 **5. Teszteset:**
