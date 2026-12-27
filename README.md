@@ -30,12 +30,13 @@ Teszt megnevezése:
 Termék törlése a kosárból  
 Teszt típusa: Manuális/ pozitív  
 Prioritás: High  
+Környezet: Google Chrome, Windows 11  
 Előfeltételek: A kosárban legalább egy termék van  
-Tesztadat: Browser: Google Chrome Termék: Piros kabát  
+Tesztadat: Termék: Piros kabát  
 Végrehajtási lépések:  
 	1. Nyissa meg a kosár oldalt.  
-	2. Kattintson a második termék mellett található „Törlés” ikonra.  
-Elvárt eredmény: A kosárban a kitörölt termék többé nem jelenik meg.
+	2. Kattintson a termék mellett található „Törlés” ikonra.  
+Elvárt eredmény: A kosárban a kitörölt termék többé nem jelenik meg, illetve a kosár végösszege és darabszáma helyesen frissül.
 
 
 **3. Teszteset:**
