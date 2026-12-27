@@ -24,63 +24,63 @@ Hungarian
 
 **2. Teszteset:**
 
-TC ID: TC-KOSAR-004  
-Teszt megnevezése: Termék törlése a kosárból  
-Teszt típusa: Manuális/ pozitív  
-Prioritás: High  
-Környezet: Google Chrome, Windows 11  
-Előfeltételek: A kosárban legalább egy termék van  
-Tesztadat: Termék: Piros kabát  
-Végrehajtási lépések:  
+**TC ID:** TC-KOSAR-004  
+**Teszt megnevezése:** Termék törlése a kosárból  
+**Teszt típusa:** Manuális/ pozitív  
+**Prioritás:** High  
+**Környezet:** Google Chrome, Windows 11  
+**Előfeltételek:** A kosárban legalább egy termék van  
+**Tesztadat:** Termék: Piros kabát  
+**Végrehajtási lépések:**  
 	1. Nyissa meg a kosár oldalt.  
 	2. Kattintson a termék mellett található „Törlés” ikonra.  
-Elvárt eredmény: A kosárban a kitörölt termék többé nem jelenik meg, illetve a kosár végösszege és darabszáma helyesen frissül.
+**Elvárt eredmény:** A kosárban a kitörölt termék többé nem jelenik meg, illetve a kosár végösszege és darabszáma helyesen frissül.
 
 
 **3. Teszteset:**
 
-TC ID: TC-REND-021  
-Teszt megnevezése: Rendelés megkísérlése üres kosárral  
-Teszt típusa: Manuális/ negatív  
-Prioritás: Medium  
-Környezet: Google Chrome, Windows 11  
-Előfeltételek: A kosárban nincs termék  
-Tesztadat: -
-Végrehajtási lépések:  
+**TC ID:** TC-REND-021  
+**Teszt megnevezése:** Rendelés megkísérlése üres kosárral  
+**Teszt típusa:** Manuális/ negatív  
+**Prioritás:** Medium  
+**Környezet:** Google Chrome, Windows 11  
+**Előfeltételek:** A kosárban nincs termék  
+**Tesztadat:** -
+**Végrehajtási lépések:**  
 	1. Nyissa meg a kosár oldalt, amiben nincsen termék.  
 	2. Próbálja meg elindítani a rendelési folyamatot a „Pénztár” gombra kattintva.  
-Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot, a Pénztár gomb nem kattintható.
+**Elvárt eredmény:** Nem lehet elindítani a rendelési folyamatot, a Pénztár gomb nem kattintható.
 
 
 **4. Teszteset:**
 
-TC ID: TC-01  
-Név: Sikeres időpontfoglalás regisztrált felhasználóként  
-Teszt típusa: Manuális / pozitív  
-Prioritás: High  
-Előfeltétel: Regisztrált felhasználó, létezik legalább egy szolgáltatás szabad időponttal  
-Tesztadat: Szolgáltatás: Hajvágás, Időpont: 2027.01.10. 10:00
-Tesztlépések:   
+**TC ID:** TC-01  
+**Név:** Sikeres időpontfoglalás regisztrált felhasználóként  
+**Teszt típusa:** Manuális / pozitív  
+**Prioritás:** High  
+**Előfeltétel:** Regisztrált felhasználó, létezik legalább egy szolgáltatás szabad időponttal  
+**Tesztadat:** Szolgáltatás: Hajvágás, Időpont: 2027.01.10. 10:00
+**Tesztlépések:**   
 	1.Bejelentkezés után válasszon ki egy szolgáltatást és egy időpontot.  
 	2.Indítsa a foglalási folyamatot  
 	3.Töltse ki a személyes adatokat majd rányom a foglalás gombra.  
 	4.Ellenőrzze a weboldal visszajelzését és a visszaigazoló e-mailt.  
-Elvárt eredmény: A felhasználó foglalása visszaigazolásra kerül e-mailben és a rendszerben visszaigazolt státusza van.
+**Elvárt eredmény:** A felhasználó foglalása visszaigazolásra kerül e-mailben és a rendszerben visszaigazolt státusza van.
 
 
 **5. Teszteset:**
 
-TC ID: TC-02  
-Név: Foglalási kísérlet már lefoglalt időpontra  
-Teszt típusa: Manuális / negatív  
-Prioritás: High  
-Környezet: Google Chrome, Windows 11  
-Előfeltétel: Legalább egy már foglalt időpont.  
-Tesztadat: Szolgáltatás: Hajvágás, Foglalt időpont: 2027.01.10. 10:00  
-Tesztlépések:   
+**TC ID:** TC-02  
+**Név:** Foglalási kísérlet már lefoglalt időpontra  
+**Teszt típusa:** Manuális / negatív  
+**Prioritás:** High  
+**Környezet:** Google Chrome, Windows 11  
+**Előfeltétel:** Legalább egy már foglalt időpont.  
+**Tesztadat:** Szolgáltatás: Hajvágás, Foglalt időpont: 2027.01.10. 10:00  
+**Tesztlépések:**   
 	1.	Válasszon ki egy szolgáltatást a szolgáltatások listájából.  
 	2.	Próbáljon meg rákattintani vagy kiválasztani egy már lefoglalt időpontot.  
-Elvárt eredmény: A rendszer nem engedi, hogy már lefoglalt időpontra újabb foglalást indítsunk. Hibaüzenetet ír ki arról, hogy az időpont már foglalt.  
+**Elvárt eredmény:** A rendszer nem engedi, hogy már lefoglalt időpontra újabb foglalást indítsunk. Hibaüzenetet ír ki arról, hogy az időpont már foglalt.  
 
 
 **6. Teszteset:**
