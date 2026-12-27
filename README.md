@@ -6,8 +6,7 @@ Hungarian
 **1. Teszteset:**
 
 TC ID: TC-RENDELÉS-002  
-Teszt megnevezése:  
-Sikeres rendelés leadása vendég vásárlóként utánvéttel  
+Teszt megnevezése: Sikeres rendelés leadása vendég vásárlóként utánvéttel  
 Teszt típusa: Manuális/ Pozitív  
 Prioritás: High  
 Környezet: Google Chrome, Windows 11  
@@ -55,7 +54,7 @@ Elvárt eredmény: Nem lehet elindítani a rendelési folyamatot, a Pénztár go
 
 **4. Teszteset:**
 
-TC-01  
+TC ID: TC-01  
 Név: Sikeres időpontfoglalás regisztrált felhasználóként  
 Teszt típusa: Manuális / pozitív  
 Prioritás: High  
@@ -71,19 +70,22 @@ Elvárt eredmény: A felhasználó foglalása visszaigazolásra kerül e-mailben
 
 **5. Teszteset:**
 
-TC-02  
+TC ID: TC-02  
 Név: Foglalási kísérlet már lefoglalt időpontra  
+Teszt típusa: Manuális / negatív  
+Prioritás: High  
+Környezet: Google Chrome, Windows 11  
 Előfeltétel: Legalább egy már foglalt időpont.  
-Tesztadat: Manuális / negatív  
+Tesztadat: Szolgáltatás: Hajvágás, Foglalt időpont: 2027.01.10. 10:00  
 Tesztlépések:   
-	1.	Válaszd ki egy szolgáltatást a szolgáltatások listájából.  
-	2.	Próbálj meg rákattintani vagy kiválasztani egy már lefoglalt időpontot.  
-Elvárt eredmény: A rendszer nem engedi, hogy már lefoglalt időpontra újabb foglalást indítsunk. Hibaüzenetet ír ki.
+	1.	Válasszon ki egy szolgáltatást a szolgáltatások listájából.  
+	2.	Próbáljon meg rákattintani vagy kiválasztani egy már lefoglalt időpontot.  
+Elvárt eredmény: A rendszer nem engedi, hogy már lefoglalt időpontra újabb foglalást indítsunk. Hibaüzenetet ír ki arról, hogy az időpont már foglalt.  
 
 
 **6. Teszteset:**
 
-TC-03  
+TC ID: TC-03  
 Név: Kötelező mezők üresen hagyása  
 Előfeltétel: A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.  
 Tesztadat: Manuális / negatív  
@@ -95,7 +97,7 @@ Elvárt eredmény: A rendszer nem engedi a foglalás véglegesítését és piro
 
 **7. Teszteset:**
 
-TC-04  
+TC ID: TC-04  
 Név: Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)  
 Előfeltétel: Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes.  
 Tesztadat: Manuális / negatív  
@@ -109,7 +111,7 @@ Elvárt eredmény: A rendszer nem engedi a foglalás lemondását.
 
 **8. Teszteset:**
 
-TC-05  
+TC ID: TC-05  
 Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)  
 Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont.  
 Tesztadat: Manuális / negatív  
@@ -122,7 +124,7 @@ Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítás
 
 **9. Teszteset:**
 
-ID: MENT-002  
+TC ID: MENT-002  
 Név: Video mentési funkció  
 Tesztadat:	 Email: example@example.com  
 Jelszó: Jelszo123  
