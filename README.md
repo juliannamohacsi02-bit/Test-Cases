@@ -5,21 +5,21 @@ Hungarian
 
 **1. Teszteset:**
 
-TC ID: TC-RENDELÉS-002
-Teszt megnevezése:
-Sikeres rendelés leadása vendég vásárlóként utánvételel
-Teszt típusa: Manuális/ pozitív
-Prioritás: High
-Előfeltételek: A felhasználó nincs bejelentkezve, a kosár üres
-Tesztadat: Browser: Google Chrome
-Végrehajtási lépések:
-	1. Egy kiválasztott terméket rakjon be a kosárba.
-	2. Lépjen a kosár oldalra, majd kattintson a „Tovább a pénztárhoz” gombra.
-	3. Válassza ki, hogy vendég ként szeretne rendelni.
-4. Adjon meg érvényes nevet, e-mail-címet, szállítási címet.
+TC ID: TC-RENDELÉS-002;
+Teszt megnevezése:;
+Sikeres rendelés leadása vendég vásárlóként utánvételel;
+Teszt típusa: Manuális/ pozitív;
+Prioritás: High;
+Előfeltételek: A felhasználó nincs bejelentkezve, a kosár üres;
+Tesztadat: Browser: Google Chrome;
+Végrehajtási lépések:;
+	1. Egy kiválasztott terméket rakjon be a kosárba.;
+	2. Lépjen a kosár oldalra, majd kattintson a „Tovább a pénztárhoz” gombra.;
+	3. Válassza ki, hogy vendég ként szeretne rendelni.;
+4. Adjon meg érvényes nevet, e-mail-címet, szállítási címet.;
 5. Válassza ki az utánvétel fizetési módot, majd kattintson a „Megrendelés
-elküldése” gombra.
-Elvárt eredmény: A lépések végre hajtása által, sikeres és pontos megrendelés történik.
+elküldése” gombra.;
+Elvárt eredmény: A lépések végre hajtása által, sikeres és pontos megrendelés történik.;
 
 
 **2. Teszteset:**
