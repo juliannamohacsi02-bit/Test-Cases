@@ -26,8 +26,7 @@ Elvárt eredmény: Megjelenik egy sikeres rendelést visszaigazoló oldal egy eg
 **2. Teszteset:**
 
 TC ID: TC-KOSAR-004  
-Teszt megnevezése:  
-Termék törlése a kosárból  
+Teszt megnevezése: Termék törlése a kosárból  
 Teszt típusa: Manuális/ pozitív  
 Prioritás: High  
 Környezet: Google Chrome, Windows 11  
