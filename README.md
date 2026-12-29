@@ -135,16 +135,18 @@ Hungarian
 **9. Teszteset:**
 
 TC ID: MENT-002  
-Név: Video mentési funkció  
-Teszt típusa: 
+Név: Videó mentési funkció  
+Teszt típusa: Manuális / Pozitív  
+Prioritás: Medium  
 Környezet: Google Chrome, Windows 11  
-Előfeltétel: Be van jelentkezve egy felhasználóval  
-Tesztadat:	 Email: example@example.com, Jelszó: Jelszo123  
+Előfeltétel: Be van jelentkezve egy felhasználóval, legalább egy lejátszási lista létezik, elérhető egy tetszőleges videó.  
+Tesztadat: Email: example@example.com, Jelszó: Jelszo123, Lejátszási lista: Kedvencek, Videó: Teszt  
 Lépések:  
-	1.Jelentkezzen be  
-	2.Nyisson meg egy videót  
-	3.Kattintson a mentés gombra és válasszon ki egy lejátszási listát, ahova elszeretné menteni, és mentse el.  
-Várt eredmény: Az elmentett videó a kiválasztott lejátszási listába kerül.  
+	2. Nyisson meg egy tetszőleges videót.  
+	3. Kattintson a videó alatti mentés gombra.  
+	4. Válasszon ki egy lejátszási listát. 
+	5. Nyissa meg a lejátszási listát, és ellenőrizze a tartalmát.
+Várt eredmény: Az elmentett videó a kiválasztott lejátszási listába kerül. Sikeres mentést jelző visszajelzést kap.  
 
 
 
