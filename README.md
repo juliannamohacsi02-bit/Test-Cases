@@ -85,17 +85,17 @@ Hungarian
 
 **6. Teszteset:**
 
-TC ID: TC-03  
-Név: Kötelező mezők üresen hagyása  
-Teszt típusa: Manuális / negatív  
-Prioritás: Medium  
-Előfeltétel: A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.  
-Tesztadat: -  
-Tesztlépések:   
+**TC ID:** TC-03  
+**Név:** Kötelező mezők üresen hagyása  
+**Teszt típusa:** Manuális / negatív  
+**Prioritás:** Medium  
+**Előfeltétel:** A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.  
+**Tesztadat:** Érvényes név: Teszt Elek, Érvényes e-mail-cím: example@example.com, Érvényes telefonszám: +36301111000  
+**Tesztlépések:**   
 	1. Hagyja üresen a Név, E-mail-cím és Telefonszám mezőket, majd kattintson a „Foglalás véglegesítése” gombra. 
 	2. Ismételje meg a műveletet úgy, hogy egyszerre csak egy kötelező mezőt hagy üresen, a másik kettőbe érvényes tesztadatot ír.  
 	3. Ismételje meg a műveletet úgy, hogy egyszerre két kötelező mezőt hagy üresen, a harmadikba érvényes tesztadatot ír.  
-Elvárt eredmény: A rendszer nem engedi a foglalás véglegesítését, és piros hibaüzenettel jelzi a problémát. A hibás mezők legyenek jellőlve, de a heyesen kötöltött mezők maradjanak érintetlenek.
+**Elvárt eredmény:** A rendszer nem engedi a foglalás véglegesítését, és piros hibaüzenettel jelzi a problémát. A hibás mezők legyenek jellőlve, de a heyesen kötöltött mezők maradjanak érintetlenek.
 
 
 **7. Teszteset:**
