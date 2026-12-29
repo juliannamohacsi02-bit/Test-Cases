@@ -1,8 +1,8 @@
 # Test-Cases
-Hungarian
-
-
-
+Hungarian  
+  
+**HIPOTETIKUS TESZTESETEK**  
+  
 **1. Teszteset:**
 
 **TC ID:** TC-RENDELÉS-002  
