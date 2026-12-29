@@ -89,7 +89,7 @@ Hungarian
 **Név:** Kötelező mezők üresen hagyása  
 **Teszt típusa:** Manuális / negatív  
 **Prioritás:** Medium  
-Környezet: Google Chrome, Windows 11  
+**Környezet:** Google Chrome, Windows 11  
 **Előfeltétel:** A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.  
 **Tesztadat:** Érvényes név: Teszt Elek, Érvényes e-mail-cím: example@example.com, Érvényes telefonszám: +36301111000  
 **Tesztlépések:**   
@@ -101,19 +101,19 @@ Környezet: Google Chrome, Windows 11
 
 **7. Teszteset:**
 
-TC ID: TC-04  
-Név: Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)  
-Teszt típusa: Manuális / Negatív  
-Prioritás: Medium  
-Környezet: Google Chrome, Windows 11  
-Előfeltétel: Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes. A felhasználó be van jelentkezve.  
-Tesztadat: Szolgáltatás: Hajvágás  
-Tesztlépések:   
+**TC ID:** TC-04  
+**Név:** Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)  
+**Teszt típusa:** Manuális / Negatív  
+**Prioritás:** Medium  
+**Környezet:** Google Chrome, Windows 11  
+**Előfeltétel:** Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes. A felhasználó be van jelentkezve.  
+**Tesztadat:** Szolgáltatás: Hajvágás  
+**Tesztlépések:**   
 	1. Nyissa meg a felhasználói fiókjában a Foglalásaim menüpontot.  
 	2. Válassza ki azt az aktív foglalást, amely 24 órán belül esedékes.  
 	3. Kattintson a Foglalás lemondása gombra.  
 	4. Ellenőrizze a foglalás státuszát.  
-Elvárt eredmény: A rendszer nem engedi a foglalás lemondását.
+**Elvárt eredmény:** A rendszer nem engedi a foglalás lemondását.
 
 
 **8. Teszteset:**
