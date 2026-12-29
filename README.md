@@ -1,7 +1,6 @@
 # Test-Cases
 Hungarian  
   
-**HIPOTETIKUS TESZTESETEK**  
   
 **1. Teszteset:**
 
