@@ -153,10 +153,14 @@ Hungarian
 **10. Teszteset:**
 
 TC ID: PSW003  
-Teszteset neve: Hibaüzenet megjelenése 
-Teszt típusa:  
+Teszteset neve: Hibaüzenet megjelenése hibás bejelentkezési adatok megadásakor  
+Teszt típusa: Manuális / Negatív  
 Környezet: Google Chrome, Windows 11  
-Előfeltétel: nincs  
-Tesztadat:  
-Lépések: Lépjen a bejelentkezés felületre és adjon meg hibás bejelentkezési adatot.   
-Várt eredmény: Megjelenik egy hibaüzenet
+Prioritás: High  
+Előfeltétel: A felhasználó nincs bejelentkezve.    
+Tesztadat: E-mail-cím: example@example.com, Hibás jelszó: Hiba123  
+Tesztlépések:  
+	1. Lépjen a bejelentkezés felületre.  
+	2. Adjon meg e-mail-címet és hibás jellszót.    
+	3. Kattintson a Bejelentkezés gombra.
+Várt eredmény: A bejelentkezés nem sikerül, és a felhasználó a bejelentkezési oldalon marad. Hibaüzenet jelenik meg.
