@@ -118,18 +118,18 @@ Hungarian
 
 **8. Teszteset:**
 
-TC ID: TC-05  
-Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)
-Teszt típusa: Manuális / negatív  
-Környezet: Google Chrome, Windows 11  
-Prioritás: High  
-Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont. A felhasználó be van jelentkezve.  
-Tesztadat: 
-Tesztlépések:  
+**TC ID:** TC-05  
+**Név:** Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)
+**Teszt típusa:** Manuális / negatív  
+**Környezet:** Google Chrome, Windows 11  
+**Prioritás:** High  
+**Előfeltétel:** Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont. A felhasználó be van jelentkezve.  
+**Tesztadat:** Szolgáltatás: Hajvágás, Már foglalt időpont: 2027.01.10. 14:00 Eredeti időpont: 2027.01.10. 10:00  
+**Tesztlépések:**  
 	1. Nyissa meg a felhasználói fiókjában a Foglalásaim menüpontot.  
 	2. Válassza ki azt az Aktív foglalást, és kattintson a Foglalás módosítása gombra.  
 	3. Az időpontválasztó listában próbáljon meg kiválasztani olyan időpontot, amely már foglalt, és véglegesíteni a módosítást.  
-Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítását. A már foglalt időpont nem választható ki, és az eredeti foglalás időpontja változatlan marad.
+**Elvárt eredmény:** A rendszer nem engedi a foglalás időpontjának módosítását. A már foglalt időpont nem választható ki, és az eredeti foglalás időpontja változatlan marad.
 
 
 **9. Teszteset:**
