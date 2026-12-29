@@ -102,11 +102,11 @@ Hungarian
 **7. Teszteset:**
 
 **TC ID:** TC-04  
-**Név:** Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)  
+**Név:** Foglalás lemondása 24 órán belül (regisztrált felhasználóval)  
 **Teszt típusa:** Manuális / Negatív  
 **Prioritás:** Medium  
 **Környezet:** Google Chrome, Windows 11  
-**Előfeltétel:** Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes. A felhasználó be van jelentkezve.  
+**Előfeltétel:** Regisztrált felhasználónak létezik egy már visszaigazolt foglalása, és a lefoglalt időpont 24 órán belül esedékes. A felhasználó be van jelentkezve.  
 **Tesztadat:** Szolgáltatás: Hajvágás  
 **Tesztlépések:**   
 	1. Nyissa meg a felhasználói fiókjában a Foglalásaim menüpontot.  
@@ -119,40 +119,42 @@ Hungarian
 **8. Teszteset:**
 
 TC ID: TC-05  
-Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)  
+Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)
+Teszt típusa: Manuális / negatív  
 Környezet: Google Chrome, Windows 11  
-Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont.  
-Tesztadat: Manuális / negatív  
+Prioritás: High  
+Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont. A felhasználó be van jelentkezve.  
+Tesztadat: 
 Tesztlépések:  
-	1. Nyissa meg a felhasználói fiókodban a Foglalásaim menüpontot.  
-	2. Válassza ki azt az aktív foglalást és kattintson a Foglalás módosítása gombra.  
-	3. Az időpontválasztó listában próbáljon meg kiválasztani olyan időpontot, amely már foglalt és véglegesíteni a módosítást.  
-Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítását.
+	1. Nyissa meg a felhasználói fiókjában a Foglalásaim menüpontot.  
+	2. Válassza ki azt az Aktív foglalást, és kattintson a Foglalás módosítása gombra.  
+	3. Az időpontválasztó listában próbáljon meg kiválasztani olyan időpontot, amely már foglalt, és véglegesíteni a módosítást.  
+Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítását. A már foglalt időpont nem választható ki, és az eredeti foglalás időpontja változatlan marad.
 
 
 **9. Teszteset:**
 
 TC ID: MENT-002  
 Név: Video mentési funkció  
+Teszt típusa: 
 Környezet: Google Chrome, Windows 11  
-Tesztadat:	 Email: example@example.com  
-Jelszó: Jelszo123  
 Előfeltétel: Be van jelentkezve egy felhasználóval  
+Tesztadat:	 Email: example@example.com, Jelszó: Jelszo123  
 Lépések:  
 	1.Jelentkezzen be  
 	2.Nyisson meg egy videót  
 	3.Kattintson a mentés gombra és válasszon ki egy lejátszási listát, ahova elszeretné menteni, és mentse el.  
 Várt eredmény: Az elmentett videó a kiválasztott lejátszási listába kerül.  
-Státusz: Pass
+
 
 
 **10. Teszteset:**
 
 TC ID: PSW003  
-Teszteset neve: Hibaüzenet megjelenése  
+Teszteset neve: Hibaüzenet megjelenése 
+Teszt típusa:  
+Környezet: Google Chrome, Windows 11  
 Előfeltétel: nincs  
 Tesztadat:  
-Browser: Google Chrome (v154.0)  
-OS: Windows 11  
 Lépések: Lépjen a bejelentkezés felületre és adjon meg hibás bejelentkezési adatot.   
 Várt eredmény: Megjelenik egy hibaüzenet
