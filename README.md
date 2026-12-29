@@ -89,6 +89,7 @@ Hungarian
 **Név:** Kötelező mezők üresen hagyása  
 **Teszt típusa:** Manuális / negatív  
 **Prioritás:** Medium  
+Környezet: Google Chrome, Windows 11  
 **Előfeltétel:** A felhasználó már kiválasztotta a szolgáltatást és a szabad időpontot, és megnyitotta a foglalási adatok megadására szolgáló oldalt.  
 **Tesztadat:** Érvényes név: Teszt Elek, Érvényes e-mail-cím: example@example.com, Érvényes telefonszám: +36301111000  
 **Tesztlépések:**   
@@ -102,10 +103,13 @@ Hungarian
 
 TC ID: TC-04  
 Név: Foglalás lemondásának 24 órán belül (regisztrált felhasználóval)  
-Előfeltétel: Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes.  
-Tesztadat: Manuális / negatív  
+Teszt típusa: Manuális / Negatív  
+Prioritás: Medium  
+Környezet: Google Chrome, Windows 11  
+Előfeltétel: Regisztrált felhasználónak létezik egy már visszaigazolt foglalása és a lefoglalt időpont 24órán belül esedékes. A felhasználó be van jelentkezve.  
+Tesztadat: Szolgáltatás: Hajvágás  
 Tesztlépések:   
-	1.Nyissa meg a felhasználói fiókodban a Foglalásaim menüpontot.  
+	1. Nyissa meg a felhasználói fiókjában a Foglalásaim menüpontot.  
 	2. Válassza ki azt az aktív foglalást, amely 24 órán belül esedékes.  
 	3. Kattintson a Foglalás lemondása gombra.  
 	4. Ellenőrizze a foglalás státuszát.  
@@ -116,6 +120,7 @@ Elvárt eredmény: A rendszer nem engedi a foglalás lemondását.
 
 TC ID: TC-05  
 Név: Foglalás módosítása olyan időpontra, ami már foglalt (regisztrált felhasználóval)  
+Környezet: Google Chrome, Windows 11  
 Előfeltétel: Regisztrált felhasználónak létezik már egy visszaigazolt foglalása és létezik az adott szolgáltatáshoz másik már lefoglalt időpont.  
 Tesztadat: Manuális / negatív  
 Tesztlépések:  
@@ -129,6 +134,7 @@ Elvárt eredmény: A rendszer nem engedi a foglalás időpontjának módosítás
 
 TC ID: MENT-002  
 Név: Video mentési funkció  
+Környezet: Google Chrome, Windows 11  
 Tesztadat:	 Email: example@example.com  
 Jelszó: Jelszo123  
 Előfeltétel: Be van jelentkezve egy felhasználóval  
